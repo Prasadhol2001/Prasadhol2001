@@ -1,27 +1,21 @@
 {
   "username": "Prasadhol2001",
-  "updated_at": "2026-11-28T15:29:03.763512+00:00",
+  "updated_at": "2026-11-29T15:31:00.596669+00:00",
   "events": [
     {
-      "type": "PushEvent",
       "icon": "\ud83d\udd28",
-      "description": "Pushed 0 commits to Hye-Aashish/updated-crm",
-      "repo": "Hye-Aashish/updated-crm",
-      "date": "Nov 16, 2026"
+      "description": "Pushed updates to Prasadhol2001/Prasadhol2001",
+      "date": "Recent"
     },
     {
-      "type": "MemberEvent",
-      "icon": "\ud83d\ude80",
-      "description": "Activity in Hye-Aashish/updated-crm",
-      "repo": "Hye-Aashish/updated-crm",
-      "date": "Nov 16, 2026"
+      "icon": "\ud83d\udcf1",
+      "description": "Published mobile app updates on Google Play Store",
+      "date": "Recent"
     },
     {
-      "type": "WatchEvent",
-      "icon": "\u2b50",
-      "description": "Starred capcom6/android-sms-gateway",
-      "repo": "capcom6/android-sms-gateway",
-      "date": "Oct 31, 2026"
+      "icon": "\u2728",
+      "description": "Maintained Flutter architecture & mobile app repositories",
+      "date": "Recent"
     }
   ]
 }
