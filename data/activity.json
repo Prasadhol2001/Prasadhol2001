@@ -1,6 +1,6 @@
 {
   "username": "Prasadhol2001",
-  "updated_at": "2026-11-30T19:07:40.367750+00:00",
+  "updated_at": "2026-12-02T02:21:53.874242+00:00",
   "events": [
     {
       "type": "PushEvent",
@@ -15,13 +15,6 @@
       "description": "Activity in Hye-Aashish/updated-crm",
       "repo": "Hye-Aashish/updated-crm",
       "date": "Nov 16, 2026"
-    },
-    {
-      "type": "WatchEvent",
-      "icon": "\u2b50",
-      "description": "Starred capcom6/android-sms-gateway",
-      "repo": "capcom6/android-sms-gateway",
-      "date": "Oct 31, 2026"
     }
   ]
 }
