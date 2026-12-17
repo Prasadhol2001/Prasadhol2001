@@ -1,6 +1,6 @@
 {
   "username": "Prasadhol2001",
-  "updated_at": "2026-12-16T17:12:07.298100+00:00",
+  "updated_at": "2026-12-17T12:59:14.927762+00:00",
   "events": [
     {
       "type": "PushEvent",
@@ -8,20 +8,6 @@
       "description": "Pushed 0 commits to Hye-Aashish/updated-crm",
       "repo": "Hye-Aashish/updated-crm",
       "date": "Dec 01, 2026"
-    },
-    {
-      "type": "PushEvent",
-      "icon": "\ud83d\udd28",
-      "description": "Pushed 0 commits to Hye-Aashish/updated-crm",
-      "repo": "Hye-Aashish/updated-crm",
-      "date": "Nov 16, 2026"
-    },
-    {
-      "type": "MemberEvent",
-      "icon": "\ud83d\ude80",
-      "description": "Activity in Hye-Aashish/updated-crm",
-      "repo": "Hye-Aashish/updated-crm",
-      "date": "Nov 16, 2026"
     }
   ]
 }
