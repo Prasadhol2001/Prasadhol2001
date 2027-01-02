@@ -1,13 +1,13 @@
 {
   "username": "Prasadhol2001",
-  "updated_at": "2027-01-01T14:55:40.582744+00:00",
+  "updated_at": "2027-01-02T13:39:53.464979+00:00",
   "events": [
     {
-      "type": "PushEvent",
-      "icon": "\ud83d\udd28",
-      "description": "Pushed 0 commits to Hye-Aashish/updated-crm",
-      "repo": "Hye-Aashish/updated-crm",
-      "date": "Dec 01, 2026"
+      "type": "MemberEvent",
+      "icon": "\ud83d\ude80",
+      "description": "Activity in isha-gohel181/extracls",
+      "repo": "isha-gohel181/extracls",
+      "date": "Jan 02, 2027"
     }
   ]
 }
